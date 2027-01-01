@@ -1,0 +1,298 @@
+<?xml version="1.0"?>
+<klients>
+
+    <klient>
+        <titlek>СУП АГРОСЕРВИС-ССК ОАО Слуцкий сахарорафинадный комбинат</titlek>
+        <unp>690023742</unp>
+        <lock>0</lock>
+        <users>0</users>
+    </klient>
+    <klient>
+        <titlek>ООО Армтел</titlek>
+        <unp>191414147</unp>
+        <lock>0</lock>
+        <users>0</users>
+    </klient>
+    <klient>
+        <titlek>ООО АКТИВМЕД</titlek>
+        <unp>190378194</unp>
+        <lock>0</lock>
+        <users>0</users>
+    </klient>
+    <klient>
+        <titlek>ООО Белое Море</titlek>
+        <unp>191514326</unp>
+        <lock>0</lock>
+        <users>0</users>
+    </klient>
+    <klient>
+        <titlek>Унитарное предприятие Санаторий Белорусочка</titlek>
+        <unp>600042080</unp>
+        <lock>0</lock>
+        <users>0</users>
+    </klient>
+    <klient>
+        <titlek>Унитарное предприятие Санаторий Буг</titlek>
+        <unp>200038280</unp>
+        <lock>0</lock>
+        <users>0</users>
+    </klient>
+    <klient>
+        <titlek>ООО Васендан</titlek>
+        <unp>693440845</unp>
+        <lock>0</lock>
+        <users>1</users>
+    </klient>
+    <klient>
+        <titlek>ООО Фишмэн Пауэр</titlek>
+        <unp>391825841</unp>
+        <lock>0</lock>
+        <users>0</users>
+    </klient>
+    <klient>
+        <titlek>ООО Строительная компания ГРАД</titlek>
+        <unp>693172316</unp>
+        <lock>0</lock>
+        <users>0</users>
+    </klient>
+    <klient>
+        <titlek>ООО Гранд Щебень</titlek>
+        <unp>192622570</unp>
+        <lock>0</lock>
+        <users>1</users>
+    </klient>
+    <klient>
+        <titlek>Сюткина Евгения Владимировна</titlek>
+        <unp>693347275</unp>
+        <lock>0</lock>
+        <users>1</users>
+    </klient>
+    <klient>
+        <titlek>ООО ДомЭлитСтрой</titlek>
+        <unp>193035614</unp>
+        <lock>0</lock>
+        <users>0</users>
+    </klient>
+    <klient>
+        <titlek>Религиозная община Приход в честь Всех Святых в г.Минске Минской епархии Белорусской Православной Церкви</titlek>
+        <unp>100207255</unp>
+        <lock>0</lock>
+        <users>0</users>
+    </klient>
+    <klient>
+        <titlek>ООО ЭлектроМонтажные Технологии</titlek>
+        <unp>193722438</unp>
+        <lock>0</lock>
+        <users>0</users>
+    </klient>
+    <klient>
+        <titlek>Государственное предприятие Санаторий Ислочь НАН Беларуси</titlek>
+        <unp>600041439</unp>
+        <lock>0</lock>
+        <users>11</users>
+    </klient>
+    <klient>
+        <titlek>Унитарное предприятие Санаторий Криница</titlek>
+        <unp>600042208</unp>
+        <lock>0</lock>
+        <users>0</users>
+    </klient>
+    <klient>
+        <titlek>КУП Детский реабилитационно-оздоровительный центр Лесная поляна</titlek>
+        <unp>500328376</unp>
+        <lock>0</lock>
+        <users>0</users>
+    </klient>
+    <klient>
+        <titlek>Унитарное предприятие Санаторий Лесные озёра</titlek>
+        <unp>300006712</unp>
+        <lock>0</lock>
+        <users>0</users>
+    </klient>
+    <klient>
+        <titlek>Унитарное предприятие Санаторий Лётцы</titlek>
+        <unp>300064404</unp>
+        <lock>0</lock>
+        <users>0</users>
+    </klient>
+    <klient>
+        <titlek>Лепельский военный санаторий</titlek>
+        <unp>300039931</unp>
+        <lock>0</lock>
+        <users>0</users>
+    </klient>
+    <klient>
+        <titlek>ООО Медвежонок Панда</titlek>
+        <unp>693343001</unp>
+        <lock>0</lock>
+        <users>1</users>
+    </klient>
+    <klient>
+        <titlek>ООО МИСОНтрейд</titlek>
+        <unp>692064475</unp>
+        <lock>0</lock>
+        <users>1</users>
+    </klient>
+    <klient>
+        <titlek>ООО ПАКТ-М</titlek>
+        <unp>100169636</unp>
+        <lock>0</lock>
+        <users>0</users>
+    </klient>
+    <klient>
+        <titlek>Пикулина Татьяна Васильевна</titlek>
+        <unp>193357418</unp>
+        <lock>0</lock>
+        <users>1</users>
+    </klient>
+    <klient>
+        <titlek>ООО Планета упаковки</titlek>
+        <unp>193769626</unp>
+        <lock>0</lock>
+        <users>5</users>
+    </klient>
+    <klient>
+        <titlek>БНТУ</titlek>
+        <unp>100354447</unp>
+        <lock>0</lock>
+        <users>0</users>
+    </klient>
+    <klient>
+        <titlek>Санаторий Пралеска ОАО Амкодор-Белвар</titlek>
+        <unp>600396648</unp>
+        <lock>0</lock>
+        <users>0</users>
+    </klient>
+    <klient>
+        <titlek>Унитарное предприятие Санаторий Приднепровский</titlek>
+        <unp>400042629</unp>
+        <lock>0</lock>
+        <users>0</users>
+    </klient>
+    <klient>
+        <titlek>Унитарное предприятие Санаторий Приморский</titlek>
+        <unp>600397856</unp>
+        <lock>0</lock>
+        <users>0</users>
+    </klient>
+    <klient>
+        <titlek>Унитарное предприятие Санаторий Серебряные ключи</titlek>
+        <unp>490421404</unp>
+        <lock>0</lock>
+        <users>0</users>
+    </klient>
+    <klient>
+        <titlek>ООО СЛАВПРОДСЕРВИС</titlek>
+        <unp>690307051</unp>
+        <lock>0</lock>
+        <users>0</users>
+    </klient>
+    <klient>
+        <titlek>Унитарное предприятие Детский санаторий Свислочь</titlek>
+        <unp>700005101</unp>
+        <lock>0</lock>
+        <users>0</users>
+    </klient>
+    <klient>
+        <titlek>КУП Детский реабилитационно-оздоровительный центр Свитанак</titlek>
+        <unp>200403974</unp>
+        <lock>0</lock>
+        <users>0</users>
+    </klient>
+    <klient>
+        <titlek>ЗАО Турец</titlek>
+        <unp>690022468</unp>
+        <lock>0</lock>
+        <users>0</users>
+    </klient>
+    <klient>
+        <titlek>Филиал СХК Великополье КУП Минсктранс</titlek>
+        <unp>601055711</unp>
+        <lock>0</lock>
+        <users>0</users>
+    </klient>
+    <klient>
+        <titlek>Филиал Санаторий Волма</titlek>
+        <unp>601033174</unp>
+        <lock>0</lock>
+        <users>0</users>
+    </klient>
+    <klient>
+        <titlek>Липень Сергей Чеславович</titlek>
+        <unp>690776511</unp>
+        <lock>0</lock>
+        <users>0</users>
+    </klient>
+    <klient>
+        <titlek>Цыбулько Наталья Игоревна</titlek>
+        <unp>691977279</unp>
+        <lock>0</lock>
+        <users>0</users>
+    </klient>
+    <klient>
+        <titlek>ООО Зефирная</titlek>
+        <unp>193635405</unp>
+        <lock>0</lock>
+        <users>0</users>
+    </klient>
+    <klient>
+        <titlek>ООО Цыба-бай</titlek>
+        <unp>693323740</unp>
+        <lock>0</lock>
+        <users>1</users>
+    </klient>
+    <klient>
+        <titlek>M_Vasilenko</titlek>
+        <unp>192440583, 692106697</unp>
+        <lock>0</lock>
+        <users>1</users>
+    </klient>
+    <klient>
+        <titlek>test</titlek>
+        <unp>000000000</unp>
+        <lock>0</lock>
+        <users>0</users>
+    </klient>
+    <klient>
+        <titlek>test</titlek>
+        <unp>000000001</unp>
+        <lock>0</lock>
+        <users>0</users>
+    </klient>
+    <klient>
+        <titlek>bai_muvu_pro</titlek>
+        <unp>193040706</unp>
+        <lock>-1</lock>
+        <users>0</users>
+    </klient>
+    <klient>
+        <titlek>ООО «Инженерные технологии 21 век»</titlek>
+        <unp>194042788</unp>
+        <lock>0</lock>
+        <users>2</users>
+    </klient>
+    <klient>
+        <titlek>Малесплюс</titlek>
+        <unp>190660264</unp>
+        <lock>0</lock>
+        <users>0</users>
+    </klient>
+    <klient>
+        <titlek>Белновил</titlek>
+        <unp>190643614</unp>
+        <lock>0</lock>
+        <users>0</users>
+    </klient>
+    <klient>
+        <titlek>Малестранс</titlek>
+        <unp>690848570</unp>
+        <lock>0</lock>
+        <users>0</users>
+    </klient>
+    <klient>
+        <titlek>Колвик-Фиш</titlek>
+        <unp>193383724</unp>
+        <lock>0</lock>
+        <users>0</users>
+    </klient>
+</klients>
